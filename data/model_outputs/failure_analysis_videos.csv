@@ -1,0 +1,17 @@
+channel_name_short,type,title,model_prob,avg_views_per_day,duration_mins,topic,upload_day,upload_year,date,url
+Cocomelon,False Positive,My Body Song | CoComelon Nursery Rhymes & Kids Songs,0.93,5185.0,4.6,Educational_Learning,Tuesday,2019,2019-08-20,https://www.youtube.com/watch?v=yRNXfe9-aWo
+Cocomelon,False Positive,My Body Song + More Nursery Rhymes & Kids Songs - CoComelon,0.82,29773.0,36.3,Compilations,Friday,2019,2019-09-13,https://www.youtube.com/watch?v=35D0tpEPSvo
+Cocomelon,False Positive,This is the Way (Bedtime Edition) | CoComelon Nursery Rhymes & Kids Songs,0.8,16252.0,2.2,Educational_Routines,Tuesday,2020,2020-08-04,https://www.youtube.com/watch?v=tK3cQIhqjI0
+Cocomelon,False Positive,Winter Song (Fun in the Snow) + More Nursery Rhymes & Kids Songs - CoComelon,0.79,18491.0,35.5,Compilations,Friday,2019,2019-01-18,https://www.youtube.com/watch?v=4f0THooo3U4
+Cocomelon,False Negative,Five Little Monkeys Jumping on the Bed 2 + More Nursery Rhymes & Kids Songs - CoComelon,0.14,53231.0,47.1,Compilations,Tuesday,2016,2016-11-22,https://www.youtube.com/watch?v=Hm14pyibQhQ
+Cocomelon,False Negative,Crocodile Alligator Song | + More Nursery Rhymes & Kids Songs - CoComelon,0.14,37594.0,42.3,Compilations,Tuesday,2016,2016-11-08,https://www.youtube.com/watch?v=mZG9ciO1-PY
+Cocomelon,False Negative,I'm an Excavator JJ! 👷‍♂️ + More CoComelon Nursery Rhymes & Kids Songs,0.17,39229.0,31.3,Compilations,Thursday,2025,2025-09-11,https://www.youtube.com/watch?v=b-z4aJ1OcJA
+Cocomelon,False Negative,Silly Halloween Song + More Nursery Rhymes & Kids Songs - CoComelon,0.18,33947.0,29.0,Special_Events,Saturday,2022,2022-10-15,https://www.youtube.com/watch?v=Ay3m-zZ4KLs
+Nick Jr.,False Positive,"PAW Patrol Missions OUTSIDE of Adventure Bay! ft. Skye, Rocky, and More! | 90 minutes | Nick Jr.",0.97,1408.0,92.1,PAW Patrol,Saturday,2026,2026-04-04,https://www.youtube.com/watch?v=QKUUw2LWOH4
+Nick Jr.,False Positive,PAW Patrol's Biggest Adventures! 💥 90 Minutes | Nick Jr.,0.91,1057.0,90.5,PAW Patrol,Saturday,2024,2024-06-29,https://www.youtube.com/watch?v=2G1Jeg6Ayi0
+Nick Jr.,False Positive,PAW Patrol Pups vs. Mayor Humdinger! #3 w/ Rocky | 2 Hour Compilation | Nick Jr.,0.91,1275.0,119.3,PAW Patrol,Saturday,2024,2024-08-10,https://www.youtube.com/watch?v=-Q0xoIR__rQ
+Nick Jr.,False Positive,PAW Patrol Jungle Pups Spin the Wheel #1! w/ Tracker & Skye | Games For Kids | Nick Jr.,0.88,593.0,33.8,PAW Patrol,Saturday,2024,2024-01-13,https://www.youtube.com/watch?v=J2hkP3UA8ek
+Nick Jr.,False Negative,"Rubble Builds a Fun Bubble Bath for Motor! 🫧 w/ Mix, Charger & Wheeler | Nick Jr.",0.05,3744.0,4.4,Rubble & Crew,Thursday,2024,2024-04-11,https://www.youtube.com/watch?v=yujcSpOc424
+Nick Jr.,False Negative,Super Duper Bunny League Best Action Adventures! 💥 30 Minutes | Nick Jr.,0.08,2022.0,31.8,New Series,Friday,2025,2025-06-13,https://www.youtube.com/watch?v=78xMGZf7rrE
+Nick Jr.,False Negative,Learn to Read the Alphabet w/ Shimmer and Shine 📚 Noggin,0.12,2544.0,1.6,Noggin Learning & Wellness,Sunday,2024,2024-01-07,https://www.youtube.com/watch?v=QhQsPjH-xZQ
+Nick Jr.,False Negative,"Know Your Nick Jr. Trivia Game! w/ PAW Patrol, Blaze & Bubble Guppies | 30 Minutes | Nick Jr.",0.12,2994.0,30.9,Multi-Show Compilations,Sunday,2024,2024-09-01,https://www.youtube.com/watch?v=ANowx17aD28

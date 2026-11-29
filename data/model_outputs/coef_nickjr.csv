@@ -1,0 +1,26 @@
+Rank,Feature (readable name),raw_feature,coefficient,ci_low,ci_high,ci_excludes_0,What it means
+1,Content: PAW Patrol,onehotencoder__topic_PAW Patrol,1.816139519483082,1.437592593172979,2.3337021749941154,True,More likely to beat the channel's median
+2,Upload day: Saturday,onehotencoder__upload_day_Saturday,1.233512585523377,0.5107498541318962,1.888512226917173,True,More likely to beat the channel's median
+3,Content: Blaze,onehotencoder__topic_Blaze,0.8226257955541973,0.35075528352858054,1.311647067277799,True,More likely to beat the channel's median
+4,Upload day: Wednesday,onehotencoder__upload_day_Wednesday,0.7310020022314231,0.2489688235973096,1.3374427688848265,True,More likely to beat the channel's median
+5,Duration: 1-2 min,onehotencoder__duration_bucket_1-2 mins,0.6210169027344689,-0.25829074463741536,1.471473974388646,False,"More likely to beat the channel's median (only 17 videos in training data, read with care)"
+6,Duration: 90+ min,onehotencoder__duration_bucket_90+ mins,0.48513950741813944,-0.06787425173122531,1.208848849366931,False,More likely to beat the channel's median
+7,Upload day: Monday,onehotencoder__upload_day_Monday,0.20633409157096808,-0.4480327747816435,0.7532212257681408,False,"More likely to beat the channel's median (only 10 videos in training data, read with care)"
+8,Season: Summer,onehotencoder__upload_season_Summer,0.18207353646012098,-0.09855268268063919,0.5037003700712279,False,More likely to beat the channel's median
+9,Season: Fall,onehotencoder__upload_season_Fall,0.1659119703015587,-0.22033776814863315,0.5667113774245077,False,More likely to beat the channel's median
+10,Uploads per week (more),standardscaler__uploads_per_week,0.1388052084652953,-0.09905299615195749,0.3655471517948885,False,More likely to beat the channel's median
+11,Content: Other Shows & Promos,onehotencoder__topic_Other Shows & Promos,0.04689532734416196,-0.733976414599367,0.7123702102153951,False,More likely to beat the channel's median
+12,Season: Winter,onehotencoder__upload_season_Winter,-0.024478686205092477,-0.400862791026288,0.3521198779259196,False,Less likely to beat the channel's median
+13,Duration: 15-45 min,onehotencoder__duration_bucket_15-45 mins,-0.08670911056166114,-0.6289747414751826,0.4340554798352156,False,Less likely to beat the channel's median
+14,Duration: 45-90 min,onehotencoder__duration_bucket_45-90 mins,-0.12204083391920123,-0.6941525205500501,0.31636665040239725,False,Less likely to beat the channel's median
+15,Upload day: Sunday,onehotencoder__upload_day_Sunday,-0.13754706839416686,-0.5809913377440289,0.4007929317730053,False,Less likely to beat the channel's median
+16,Duration: 5-15 min,onehotencoder__duration_bucket_5-15 mins,-0.22785460247674277,-0.7684463413132201,0.31536344530525,False,Less likely to beat the channel's median
+17,Content: Rubble & Crew,onehotencoder__topic_Rubble & Crew,-0.2503013716680435,-1.1029080931589237,0.4431202922265824,False,"Less likely to beat the channel's median (only 25 videos in training data, read with care)"
+18,Content: Multi-Show Compilations,onehotencoder__topic_Multi-Show Compilations,-0.29219132782432,-1.1500378276459304,0.5757268627533906,False,"Less likely to beat the channel's median (only 19 videos in training data, read with care)"
+19,Upload day: Thursday,onehotencoder__upload_day_Thursday,-0.3158647061697345,-0.9723266058670456,0.2721748181363498,False,Less likely to beat the channel's median
+20,Season: Spring,onehotencoder__upload_season_Spring,-0.3294673912225662,-0.7008812066888482,0.04051245573644058,False,Less likely to beat the channel's median
+21,Upload day: Friday,onehotencoder__upload_day_Friday,-0.4073377706018201,-0.9654137446256044,0.1421073656256666,False,Less likely to beat the channel's median
+22,Duration: 2-5 min,onehotencoder__duration_bucket_2-5 mins,-0.6755124338609839,-1.2777631405524823,-0.07728995699931435,True,Less likely to beat the channel's median
+23,Content: New Series,onehotencoder__topic_New Series,-0.9673046372169507,-1.6714257689487269,-0.3531613769948851,True,Less likely to beat the channel's median
+24,Content: Noggin Learning & Wellness,onehotencoder__topic_Noggin Learning & Wellness,-1.1818238763381061,-1.7182761660801724,-0.683684017317803,False,"None of its 20 training videos beat the median: direction is clear, but the coefficient size isn't meaningful"
+25,Upload day: Tuesday,onehotencoder__upload_day_Tuesday,-1.316059704826026,-1.9496522950581001,-0.7977798952267496,True,Less likely to beat the channel's median

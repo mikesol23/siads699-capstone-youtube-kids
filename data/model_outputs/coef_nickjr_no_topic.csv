@@ -1,0 +1,19 @@
+Rank,Feature (readable name),raw_feature,coefficient,ci_low,ci_high,ci_excludes_0,What it means
+1,Upload day: Saturday,onehotencoder__upload_day_Saturday,1.3912123778574417,0.7658168369924414,2.039026582247731,True,More likely to beat the channel's median
+2,Upload day: Wednesday,onehotencoder__upload_day_Wednesday,1.2432205472119768,0.8224156781222655,1.8120764992312761,True,More likely to beat the channel's median
+3,Duration: 90+ min,onehotencoder__duration_bucket_90+ mins,1.1479734606871725,0.5962602347006298,1.8652199587358462,True,More likely to beat the channel's median
+4,Season: Fall,onehotencoder__upload_season_Fall,0.2593454273973399,-0.10793071564376894,0.6443996335281433,False,More likely to beat the channel's median
+5,Season: Summer,onehotencoder__upload_season_Summer,0.18729211345523444,-0.09221830233483568,0.4843909268637867,False,More likely to beat the channel's median
+6,Uploads per week (more),standardscaler__uploads_per_week,0.07603826762944199,-0.1543825258935972,0.27835950596880327,False,More likely to beat the channel's median
+7,Duration: 45-90 min,onehotencoder__duration_bucket_45-90 mins,0.051627994094480385,-0.44634717129782453,0.47238309066169354,False,More likely to beat the channel's median
+8,Duration: 1-2 min,onehotencoder__duration_bucket_1-2 mins,-0.011429154898949086,-0.9901694660888901,0.8537030433490571,False,"Less likely to beat the channel's median (only 17 videos in training data, read with care)"
+9,Duration: 5-15 min,onehotencoder__duration_bucket_5-15 mins,-0.04291893463757257,-0.5358794584115708,0.46569516717842585,False,Less likely to beat the channel's median
+10,Season: Winter,onehotencoder__upload_season_Winter,-0.07267971587757656,-0.4650190289302651,0.2939607218542775,False,Less likely to beat the channel's median
+11,Upload day: Monday,onehotencoder__upload_day_Monday,-0.25327066140208554,-0.962586466369752,0.4721297637256676,False,"Less likely to beat the channel's median (only 10 videos in training data, read with care)"
+12,Season: Spring,onehotencoder__upload_season_Spring,-0.33288788147860787,-0.7256922652375728,-0.0018869413699854425,True,Less likely to beat the channel's median
+13,Duration: 15-45 min,onehotencoder__duration_bucket_15-45 mins,-0.3466868097900056,-0.8617193018898524,0.11594031084832693,False,Less likely to beat the channel's median
+14,Upload day: Sunday,onehotencoder__upload_day_Sunday,-0.45828316566395266,-0.8995646833245419,-0.012220662062554268,True,Less likely to beat the channel's median
+15,Upload day: Friday,onehotencoder__upload_day_Friday,-0.5866645888066582,-1.0692405001696486,-0.10565963814103131,True,Less likely to beat the channel's median
+16,Upload day: Thursday,onehotencoder__upload_day_Thursday,-0.6207842390159448,-1.21719052072066,-0.18422518875528002,True,Less likely to beat the channel's median
+17,Upload day: Tuesday,onehotencoder__upload_day_Tuesday,-0.6743603266843877,-1.2556437684300406,-0.1876843692201071,True,Less likely to beat the channel's median
+18,Duration: 2-5 min,onehotencoder__duration_bucket_2-5 mins,-0.7574966119587352,-1.348888416666861,-0.22429842629063287,True,Less likely to beat the channel's median

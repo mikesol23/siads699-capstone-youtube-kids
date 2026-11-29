@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+altair
+sentence-transformers
+umap-learn
+bertopic
+gspread
+google-auth

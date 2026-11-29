@@ -1,0 +1,25 @@
+Rank,Feature (readable name),raw_feature,coefficient,ci_low,ci_high,ci_excludes_0,What it means
+1,Content: Vehicles,onehotencoder__topic_Vehicles,0.7612921203519171,0.40458116623672735,1.1233340706641424,True,More likely to beat the channel's median
+2,Duration: 2-5 min,onehotencoder__duration_bucket_2-5 mins,0.6409506326025555,0.32607324606021526,1.0066396919561598,True,More likely to beat the channel's median
+3,Duration: 5-15 min,onehotencoder__duration_bucket_5-15 mins,0.6246753039600161,0.2679540931932844,0.9717287195886017,True,More likely to beat the channel's median
+4,Season: Summer,onehotencoder__upload_season_Summer,0.30354491781002363,0.06983731100417157,0.5808892343800958,True,More likely to beat the channel's median
+5,Upload day: Wednesday,onehotencoder__upload_day_Wednesday,0.22661433158027747,-0.1821819585167432,0.5809894862734557,False,More likely to beat the channel's median
+6,Upload day: Monday,onehotencoder__upload_day_Monday,0.21116741977226894,-0.33114212975375873,0.7876119383055867,False,"More likely to beat the channel's median (only 21 videos in training data, read with care)"
+7,Upload day: Sunday,onehotencoder__upload_day_Sunday,0.1809889023318318,-0.25764101286437024,0.5813974511379829,False,"More likely to beat the channel's median (only 11 videos in training data, read with care)"
+8,Content: Compilations,onehotencoder__topic_Compilations,0.17772661824144456,-0.11350426232057427,0.4776298024105666,False,More likely to beat the channel's median
+9,Content: Educational Routines,onehotencoder__topic_Educational_Routines,0.042684998724316595,-0.3080471650534295,0.34486933869524045,False,More likely to beat the channel's median
+10,Season: Spring,onehotencoder__upload_season_Spring,0.03806636273621781,-0.20252310090057846,0.2783056772939279,False,More likely to beat the channel's median
+11,Upload day: Friday,onehotencoder__upload_day_Friday,0.01455955374728855,-0.2565982840946124,0.29184973362139216,False,More likely to beat the channel's median
+12,Duration: 90+ min,onehotencoder__duration_bucket_90+ mins,-0.02369965363750444,-0.4653480771214512,0.4712802199362381,False,"Less likely to beat the channel's median (only 8 videos in training data, read with care)"
+13,Content: Educational Learning,onehotencoder__topic_Educational_Learning,-0.026783309228154535,-0.33197555379135446,0.23020620647892745,False,Less likely to beat the channel's median
+14,Upload day: Tuesday,onehotencoder__upload_day_Tuesday,-0.07209032234537836,-0.3778019937544057,0.26815437569636574,False,Less likely to beat the channel's median
+15,Season: Fall,onehotencoder__upload_season_Fall,-0.10316677908294192,-0.3656632936230935,0.15656001154734445,False,Less likely to beat the channel's median
+16,Uploads per week (more),standardscaler__uploads_per_week,-0.14222157974488348,-0.32239857460252985,0.03299788984799923,False,Less likely to beat the channel's median
+17,Upload day: Saturday,onehotencoder__upload_day_Saturday,-0.16449055867555318,-0.5150169327981808,0.18034744107975664,False,Less likely to beat the channel's median
+18,Season: Winter,onehotencoder__upload_season_Winter,-0.2591908865162009,-0.531407857823514,-0.005565444543293077,True,Less likely to beat the channel's median
+19,Content: Character Stories,onehotencoder__topic_Character_Stories,-0.2642970510511647,-0.5623182103331068,-0.041668849490285056,False,Too few videos to report (3 in training data)
+20,Duration: 15-45 min,onehotencoder__duration_bucket_15-45 mins,-0.3072734148979057,-0.581837896385353,-0.01707330750245434,True,Less likely to beat the channel's median
+21,Duration: 45-90 min,onehotencoder__duration_bucket_45-90 mins,-0.32645860305096325,-0.7058615884912386,-0.037148231282960346,True,Less likely to beat the channel's median
+22,Upload day: Thursday,onehotencoder__upload_day_Thursday,-0.4174957114636365,-0.8069859481315733,-0.054863451858782414,True,Less likely to beat the channel's median
+23,Duration: 1-2 min,onehotencoder__duration_bucket_1-2 mins,-0.6289406500290998,-0.9348086602456858,-0.306786557713124,True,"Less likely to beat the channel's median (only 17 videos in training data, read with care)"
+24,Content: Special Events,onehotencoder__topic_Special_Events,-0.7113697620912592,-1.1701992182548582,-0.3205319212597634,True,Less likely to beat the channel's median

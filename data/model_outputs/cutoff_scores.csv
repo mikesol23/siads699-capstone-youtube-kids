@@ -1,0 +1,3 @@
+Channel,C,CV ROC AUC (median),CV ROC AUC (top 25%),CV Precision (median),CV Precision (top 25%),Baseline precision (top 25%)
+Cocomelon,0.31622776601683794,0.818 ± 0.026,0.814 ± 0.024,0.767 ± 0.050,0.735 ± 0.082,0.245
+Nick Jr.,1.0,0.839 ± 0.039,0.796 ± 0.051,0.791 ± 0.038,0.551 ± 0.065,0.229
