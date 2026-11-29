@@ -3,9 +3,7 @@
 SIADS 699 Capstone
 
 ## Project
-Which content and publishing characteristics are associated with above-normal video performance on Cocomelon and Nick Jr., and where is the whitespace?
-
-A video is a "high performer" if its average daily views are at or above the median for its own channel. One interpretable logistic regression is fit per channel.
+Which content is associated with strong performance on Cocomelon and Nick Jr. and where is the whitespace? A video is a "high performer" if its average daily views are at or above the median for its own channel. One interpretable logistic regression is fit per channel.
 
 ## Data
 Dataset was collected via Apify. Channels: Cocomelon and Nick Jr. (Nick Jr. pulled Aug 30, 2026).
