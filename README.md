@@ -6,7 +6,7 @@ SIADS 699 Capstone, University of Michigan Master of Applied Data Science
 
 Which content is associated with strong performance on Cocomelon and Nick Jr., and where is the whitespace?
 
-A video is a **high performer** if its average daily views are at or above the median for its own channel. One interpretable logistic regression is fit per channel, using upload day, upload season, video length (duration bucket), content topic, and upload frequency (uploads per week), with upload year as a control for video age. The whitespace analysis then compares each topic's high-performer rate with its share of the channel's catalog.
+A video is a high performer if its average daily views are at or above the median for its own channel. One interpretable logistic regression is fit per channel, using upload day, upload season, video length (duration bucket), content topic, and upload frequency (uploads per week), with upload year as a control for video age. The whitespace analysis then compares each topic's high-performer rate with its share of the channel's catalog.
 
 ## Team
 
